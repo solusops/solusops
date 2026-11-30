@@ -243,15 +243,14 @@ Wish you a good-looking profile README!
 
 ```text
 💬 Programming Languages: 
-Python                   31 hrs 15 mins      ████████████████████░░░░░   79.35 % 
-Markdown                 7 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   18.57 % 
-JSON                     29 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.25 % 
-Bash                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
-Git Config               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Other                    7 hrs 32 mins       ████████████████████████░   96.53 % 
+Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
+TeX                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
 ```
 
 
- Last Updated on 23/11/2026 01:05:11 UTC
+ Last Updated on 30/11/2026 02:13:50 UTC
 <!--END_SECTION:waka-->
 
 </details>
