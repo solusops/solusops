@@ -227,15 +227,15 @@ Wish you a good-looking profile README!
 </picture></summary>
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.44%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.45%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.82 % 
-🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.20 % 
-🌃 Evening                2489 commits        ███████████░░░░░░░░░░░░░░   44.42 % 
-🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
+🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.16 % 
+🌃 Evening                2494 commits        ███████████░░░░░░░░░░░░░░   44.47 % 
+🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
 ```
 
 
@@ -243,14 +243,15 @@ Wish you a good-looking profile README!
 
 ```text
 💬 Programming Languages: 
-Other                    7 hrs 32 mins       ████████████████████████░   96.53 % 
-Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.19 % 
-TeX                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+Python                   17 hrs 4 mins       ██████████░░░░░░░░░░░░░░░   39.50 % 
+Markdown                 8 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+TeX                      7 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
+Other                    3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+Image (png)              2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
 ```
 
 
- Last Updated on 30/11/2026 02:13:50 UTC
+ Last Updated on 07/12/2026 02:05:12 UTC
 <!--END_SECTION:waka-->
 
 </details>
