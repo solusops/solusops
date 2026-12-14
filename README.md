@@ -227,15 +227,15 @@ Wish you a good-looking profile README!
 </picture></summary>
 
 <!--START_SECTION:waka-->
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.45%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.50%20million%20lines%20of%20code-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.16 % 
-🌃 Evening                2494 commits        ███████████░░░░░░░░░░░░░░   44.47 % 
-🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
+🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
+🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.04 % 
+🌃 Evening                2514 commits        ███████████░░░░░░░░░░░░░░   44.67 % 
+🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
 ```
 
 
@@ -243,15 +243,15 @@ Wish you a good-looking profile README!
 
 ```text
 💬 Programming Languages: 
-Python                   17 hrs 4 mins       ██████████░░░░░░░░░░░░░░░   39.50 % 
-Markdown                 8 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
-TeX                      7 hrs 22 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
-Other                    3 hrs 27 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
-Image (png)              2 hrs 59 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.91 % 
+Markdown                 34 hrs 1 min        ████████████░░░░░░░░░░░░░   47.02 % 
+Python                   19 hrs 36 mins      ███████░░░░░░░░░░░░░░░░░░   27.10 % 
+Other                    7 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
+JSON                     4 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
+C++                      2 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
 ```
 
 
- Last Updated on 07/12/2026 02:05:12 UTC
+ Last Updated on 14/12/2026 09:24:23 UTC
 <!--END_SECTION:waka-->
 
 </details>
