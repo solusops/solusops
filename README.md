@@ -232,10 +232,10 @@ Wish you a good-looking profile README!
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.77 % 
-🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.04 % 
-🌃 Evening                2514 commits        ███████████░░░░░░░░░░░░░░   44.67 % 
-🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.52 % 
+🌞 Morning                606 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+🌆 Daytime                1972 commits        █████████░░░░░░░░░░░░░░░░   35.00 % 
+🌃 Evening                2521 commits        ███████████░░░░░░░░░░░░░░   44.74 % 
+🌙 Night                  536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
 ```
 
 
@@ -243,15 +243,15 @@ Wish you a good-looking profile README!
 
 ```text
 💬 Programming Languages: 
-Markdown                 34 hrs 1 min        ████████████░░░░░░░░░░░░░   47.02 % 
-Python                   19 hrs 36 mins      ███████░░░░░░░░░░░░░░░░░░   27.10 % 
-Other                    7 hrs 49 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.81 % 
-JSON                     4 hrs 10 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-C++                      2 hrs 49 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+Other                    67 hrs 58 mins      ██████████████████░░░░░░░   71.60 % 
+Python                   14 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   15.74 % 
+Markdown                 7 hrs 29 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
+PowerShell               2 hrs 28 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+JSON                     1 hr 22 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 ```
 
 
- Last Updated on 14/12/2026 09:24:23 UTC
+ Last Updated on 20/12/2026 23:22:02 UTC
 <!--END_SECTION:waka-->
 
 </details>
